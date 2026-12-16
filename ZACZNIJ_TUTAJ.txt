@@ -1,0 +1,39 @@
+DELTAMAXX - LIVE COACH 2.0
+==========================
+
+Co to jest
+Trener na zywo do Le Mans Ultimate. W trakcie jazdy pokazuje delte do Twojego PB,
+wykres straty i zysku na okrazeniu, tabele zakretow z powodem straty oraz kafelki
+4 opon, paliwa i silnika. Po kazdym okrazeniu moze powiedziec po polsku, gdzie
+straciles czas. Czyta pamiec gry LMU_Data, nie zmienia plikow gry i nie laczy sie
+z internetem.
+
+Zanim uruchomisz (raz)
+1. Zainstaluj Python 3.12 lub nowszy z python.org. W instalatorze zaznacz
+   "Add python.exe to PATH".
+2. Otworz Start, wpisz "cmd", Enter. Wpisz i zatwierdz:
+      pip install numpy
+   (jesli komputer ma juz numpy, ten krok mozesz pominac)
+
+Uruchomienie
+- Kliknij dwukrotnie "URUCHOM_LIVE_COACH_BEZ_GLOSU.pyw" - otwiera okno programu
+  bez lektora (glos wlaczysz przyciskiem w programie).
+- "URUCHOM_LIVE_COACH_KONSOLA.py" to lekka wersja tekstowa w konsoli.
+- Jesli Windows zapyta, czym otworzyc plik .pyw, wybierz Python (pythonw).
+
+Ustawienie na drugim monitorze
+Przeciagnij okno na drugi ekran. Program pamieta rozmiar okna.
+
+PB (Twoje najlepsze okrazenia)
+Przy pierwszym uruchomieniu program sam zaimportuje rekordy z folderu
+UserData\Telemetry gry Le Mans Ultimate. Mozesz tez kliknac w oknie
+"Importuj PB z LMU".
+
+Jesli cos nie dziala
+- Sprawdz, czy gra jest uruchomiona i czy jezdzisz w sesji (program czyta dane
+  tylko wtedy, gdy LMU dziala).
+- Sprawdz, czy "pip install numpy" zakonczylo sie bez bledow.
+- Mozesz tez uruchomic w konsoli: python lmu_live_coach_gui.py --no-voice
+- Napisz na adres, z ktorego dostales paczke, z trescia bledu.
+
+Licencja osobista na jeden komputer.
